@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+
+# Tools and generated files
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.codex/
+.project.local/
+
+# Original local build instructions
+/START-HERE.md

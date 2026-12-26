@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+/assets/motel.svg -diff
+/design/*.svg -diff
+/screenshots/index.html -diff
